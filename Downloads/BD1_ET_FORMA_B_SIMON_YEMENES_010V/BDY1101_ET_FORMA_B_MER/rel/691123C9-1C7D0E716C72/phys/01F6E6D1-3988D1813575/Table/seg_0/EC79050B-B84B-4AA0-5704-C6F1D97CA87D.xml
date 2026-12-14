@@ -1,0 +1,53 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="historial_representante" directorySegmentName="seg_0" id="EC79050B-B84B-4AA0-5704-C6F1D97CA87D">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="rut_rep" id="7BFD3706-38CB-0E5E-7AFC-2550945395EA">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="fecha_inicio" id="8639B367-25C9-A597-5B69-19F11FC2157A">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="fecha_termino" id="C3FF96DC-FEE5-D65F-906A-18E7DD34A056">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_carro" id="F53D47A9-670A-D7BB-0470-BFABD8131B65">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<foreignKeys>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="hist_rep_representante_fk" id="74F06A21-96E8-8816-A11E-7F1B979DED0D">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+</ForeignKey>
+<ForeignKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.FKProxyOraclev10g" name="hist_rep_carro_fk" id="775D80B8-3F70-263E-3467-ED6A50EA5C87">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+</ForeignKey>
+</foreignKeys>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="historial_representante_pk" id="1FED31DB-E45A-018A-6468-B9FB815A95EC">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

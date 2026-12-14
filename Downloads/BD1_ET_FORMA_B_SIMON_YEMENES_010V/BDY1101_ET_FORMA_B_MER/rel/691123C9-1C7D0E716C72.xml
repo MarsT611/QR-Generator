@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<relationalModel class="oracle.dbtools.crest.model.design.relational.RelationalDesign" name="Relational_1" id="691123C9-2C51-56AF-EABC-1C7D0E716C72" mainViewID="A967FD32-07DB-1730-D228-898548841453">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:13:24 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<shouldBeOpen>false</shouldBeOpen>
+<selectedRDBMSSite>01F6E6D1-21D0-CFBD-ABDD-3988D1813575</selectedRDBMSSite>
+<importDDLFileStamps>
+<importDDLFileStamp class="oracle.dbtools.crest.imports.DDLFileStamp">
+<fileName>BDY1101_ET_FORMA_B_MER.ddl</fileName>
+<pathName>C:\Users\usera\Downloads</pathName>
+<dbType>17</dbType>
+</importDDLFileStamp>
+</importDDLFileStamps>
+</relationalModel>

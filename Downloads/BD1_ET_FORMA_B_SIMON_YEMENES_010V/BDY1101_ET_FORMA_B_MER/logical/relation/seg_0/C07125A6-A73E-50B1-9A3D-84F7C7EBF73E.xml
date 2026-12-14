@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="asig_carro_fk" directorySegmentName="seg_0" id="C07125A6-A73E-50B1-9A3D-84F7C7EBF73E">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>90921603-0CB1-DEC4-EEF5-BE87E1B37295</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<sourcePk>7FC978F7-8BBA-711E-EB89-9C580E1867A7</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F9DB9776-9E81-1500-3B8E-9C64AB407D19</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>DDEDD5DC-769E-B1BA-AD1D-D4494052F9C4</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

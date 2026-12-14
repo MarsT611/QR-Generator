@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="dependiente_afp_fk" directorySegmentName="seg_0" id="EF656C5D-AC50-6847-EDD1-0A4C091FC7E3">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>28A8929C-033D-E0D9-333D-002EC18047F7</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<sourcePk>10ABBFD4-A333-EA4C-AD7B-D28FF5660B58</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>6D7D3ACC-D939-A86B-38B2-6E55446CDFBA</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>86F3B8CF-3441-1AB1-AC00-E56922B32F40</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

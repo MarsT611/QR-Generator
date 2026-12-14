@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1FFEEC71-97E0-4525-F43C-845D32705E9C" containerWithKeyObject="8E446013-9EBD-0D97-4204-8A94B4F08469" localFKIndex="99F70259-0A20-C39F-5957-A4E41CBDABA8" name="carro_rubro_fk">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<importedID>E76FC51C-39EA-3023-887B-B83119E8BD2C</importedID>
+<referredTableLongName>rubro</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>1D73AFB3-28AF-414D-5732-ED0BA6C70B6D</referredTableID>
+<keyObject>856F2B80-B90B-44BA-BEE3-78C6A1E96881</keyObject>
+<referredKeyID>856F2B80-B90B-44BA-BEE3-78C6A1E96881</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_rubro</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

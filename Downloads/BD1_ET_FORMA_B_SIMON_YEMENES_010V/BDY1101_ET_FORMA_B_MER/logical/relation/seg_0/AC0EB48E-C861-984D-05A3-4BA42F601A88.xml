@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="espacio_comuna_fk" directorySegmentName="seg_0" id="AC0EB48E-C861-984D-05A3-4BA42F601A88">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>1B5E0F9B-9731-6884-565D-C076B3C2473A</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<sourcePk>3447739C-C589-2681-6690-E7576942C6C5</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>94AE27F9-796C-720A-650D-5A005730A433</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>1E4ADBE9-9486-DB19-339C-E4F76006E42F</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

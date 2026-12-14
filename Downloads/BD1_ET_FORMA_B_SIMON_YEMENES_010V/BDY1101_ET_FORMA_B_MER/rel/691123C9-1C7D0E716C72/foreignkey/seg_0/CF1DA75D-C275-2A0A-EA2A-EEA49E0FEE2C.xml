@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="CF1DA75D-C275-2A0A-EA2A-EEA49E0FEE2C" containerWithKeyObject="D41306AE-B1FF-8F64-7906-29E60409EDAB" localFKIndex="6CF2B1E5-F6D9-7F96-1064-335D860FB850" name="dependiente_salud_fk">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<importedID>79A227D1-CD17-586D-D5BC-71B758C21875</importedID>
+<referredTableLongName>sistema_salud</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>921AD32C-C557-4FF9-FBC1-6E57249502DB</referredTableID>
+<keyObject>0B42EF71-3ADD-0068-FCE8-740E7C417F94</keyObject>
+<referredKeyID>0B42EF71-3ADD-0068-FCE8-740E7C417F94</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_salud</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

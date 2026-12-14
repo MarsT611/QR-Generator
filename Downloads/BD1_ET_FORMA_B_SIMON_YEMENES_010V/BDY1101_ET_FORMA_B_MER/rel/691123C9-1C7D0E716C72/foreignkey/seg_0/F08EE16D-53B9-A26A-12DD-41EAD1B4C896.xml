@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F08EE16D-53B9-A26A-12DD-41EAD1B4C896" containerWithKeyObject="EC79050B-B84B-4AA0-5704-C6F1D97CA87D" localFKIndex="74F06A21-96E8-8816-A11E-7F1B979DED0D" name="hist_rep_representante_fk">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<importedID>1F635361-18BF-64A1-2860-78E73B3AAEF4</importedID>
+<referredTableLongName>representante_legal</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>FB8E99D1-B2BA-09ED-8649-E51DF7799AFC</referredTableID>
+<keyObject>8B1E5EC6-A285-5E99-5EA6-6A253B17B976</keyObject>
+<referredKeyID>8B1E5EC6-A285-5E99-5EA6-6A253B17B976</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>rut_rep</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

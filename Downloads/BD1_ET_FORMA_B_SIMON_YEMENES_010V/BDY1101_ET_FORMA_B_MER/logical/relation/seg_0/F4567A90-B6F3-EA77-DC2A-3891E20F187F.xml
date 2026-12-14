@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="dependiente_carro_fk" directorySegmentName="seg_0" id="F4567A90-B6F3-EA77-DC2A-3891E20F187F">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>BA79FEF0-7077-FDD9-E5A5-69DA755FB870</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<sourcePk>7FC978F7-8BBA-711E-EB89-9C580E1867A7</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F9DB9776-9E81-1500-3B8E-9C64AB407D19</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>86F3B8CF-3441-1AB1-AC00-E56922B32F40</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

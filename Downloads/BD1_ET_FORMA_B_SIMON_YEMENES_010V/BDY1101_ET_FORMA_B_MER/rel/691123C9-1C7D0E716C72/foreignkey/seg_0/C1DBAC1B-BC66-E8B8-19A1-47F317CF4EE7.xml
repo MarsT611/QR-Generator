@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="C1DBAC1B-BC66-E8B8-19A1-47F317CF4EE7" containerWithKeyObject="08C83EE3-D205-DE5A-9772-6705B376EC28" localFKIndex="2654F7EA-7A92-1842-BC11-2A7B2263E1BF" name="postulacion_carro_fk">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<importedID>D86BCE86-FFE0-3F81-1DFB-913E784B1BD5</importedID>
+<referredTableLongName>carro</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>8E446013-9EBD-0D97-4204-8A94B4F08469</referredTableID>
+<keyObject>544A6E07-64BD-FD96-70E4-1208E6178858</keyObject>
+<referredKeyID>544A6E07-64BD-FD96-70E4-1208E6178858</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_carro</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

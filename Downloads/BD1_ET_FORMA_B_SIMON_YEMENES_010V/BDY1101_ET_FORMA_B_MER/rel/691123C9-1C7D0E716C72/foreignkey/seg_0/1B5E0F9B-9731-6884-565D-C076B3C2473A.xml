@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="1B5E0F9B-9731-6884-565D-C076B3C2473A" containerWithKeyObject="F51E9E06-F636-E3CA-D295-FFDC95657337" localFKIndex="5EFBC876-B71D-E8DC-3101-8A2E06E791A9" name="espacio_comuna_fk">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<importedID>9396C8CC-27C6-1485-B09C-E097D6B07D27</importedID>
+<referredTableLongName>comuna</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>E3EEF367-464B-E4B9-5005-3D9B3C86369A</referredTableID>
+<keyObject>A7C4D124-CA51-C122-C9D6-C84EC80CDB02</keyObject>
+<referredKeyID>A7C4D124-CA51-C122-C9D6-C84EC80CDB02</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_comuna</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

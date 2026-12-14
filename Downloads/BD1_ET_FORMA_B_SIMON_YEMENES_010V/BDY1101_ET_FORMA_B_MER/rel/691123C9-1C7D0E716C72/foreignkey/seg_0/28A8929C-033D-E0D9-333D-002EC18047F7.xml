@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="28A8929C-033D-E0D9-333D-002EC18047F7" containerWithKeyObject="D41306AE-B1FF-8F64-7906-29E60409EDAB" localFKIndex="E0E43775-CAB9-F9E5-E501-E27A46B97DCE" name="dependiente_afp_fk">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MER</ownerDesignName>
+<importedID>2ACA1860-3EBE-0706-EE11-3841567EAF46</importedID>
+<referredTableLongName>afp</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>B15F39C1-173B-EE05-E304-1690C74FA92C</referredTableID>
+<keyObject>79FB2066-8D74-83EC-3BDB-1B36AFC4E479</keyObject>
+<referredKeyID>79FB2066-8D74-83EC-3BDB-1B36AFC4E479</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_afp</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>
