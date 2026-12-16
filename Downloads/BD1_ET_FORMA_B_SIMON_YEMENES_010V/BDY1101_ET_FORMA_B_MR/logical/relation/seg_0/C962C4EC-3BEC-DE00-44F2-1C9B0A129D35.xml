@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="asig_espacio_fk" directorySegmentName="seg_0" id="C962C4EC-3BEC-DE00-44F2-1C9B0A129D35">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>26464669-C73B-42DF-FE87-4DC6F086C071</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<sourcePk>7C3BE61F-A64E-01C9-9972-D27404DEEED9</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>1E4ADBE9-9486-DB19-339C-E4F76006E42F</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>DDEDD5DC-769E-B1BA-AD1D-D4494052F9C4</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

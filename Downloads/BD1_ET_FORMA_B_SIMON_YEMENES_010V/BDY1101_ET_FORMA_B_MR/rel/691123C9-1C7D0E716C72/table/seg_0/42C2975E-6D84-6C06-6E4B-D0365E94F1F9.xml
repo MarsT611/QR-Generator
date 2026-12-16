@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="42C2975E-6D84-6C06-6E4B-D0365E94F1F9" name="sistema_saludv1">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>65EDB30F-023A-0419-FBB4-6797EF562D8B</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_salud" id="EAF7E29D-06BF-2C43-4597-0683DE528E02">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>895668EE-E84B-0587-A1DD-3B62548C5FA5</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>43DAA007-0B13-F919-B88C-62D7191B3B71</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_salud" id="BDFBB17B-48F6-74B2-E7E6-D0526F02312A">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>1950E346-1BFD-4156-21AD-527A41F766DB</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>11940CDE-3A5A-29E4-3AFD-BE17027DE884</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="tasa_cotizacion" id="7DEEA097-9C7A-9288-04D8-F6D1539F1E5B">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>4CAB81CB-9B72-646C-7CB2-595180BDC5E4</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>D1382233-FC85-A16F-B3DE-8C760B6ACE1E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="DE9616AA-B8C2-8B88-F43B-B8E28E061A9D" name="sistema_salud_pkv1">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>9604DE29-1C07-D8B7-F551-3EB2314660BF</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="EAF7E29D-06BF-2C43-4597-0683DE528E02"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

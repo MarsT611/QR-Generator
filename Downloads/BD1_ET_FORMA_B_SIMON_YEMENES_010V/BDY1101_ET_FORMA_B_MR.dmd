@@ -1,0 +1,16 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="BDY1101_ET_FORMA_B_MR" id="8E3B4288-B291-D9C7-28CA-CEEE41CAB6EF" version="3.5">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:13:20 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>8E3B4288-B291-D9C7-28CA-CEEE41CAB6EF</designId>
+<usedDesignStorageDescriptors>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="340FFFE7-0F0E-2CE3-1B31-DF413EE9EAF0">
+<designStoragePath>C:\BDY1101_ET_FORMA_B_MER</designStoragePath>
+</designDescr>
+<designDescr class="oracle.dbtools.crest.model.design.Design$DesignStorageDesc" id="52931141-9EDF-33DB-0E95-49E6DE809F69">
+<designStoragePath>C:\BDY1101_ET_FORMA_B_MER</designStoragePath>
+</designDescr>
+</usedDesignStorageDescriptors>
+</OSDM_Design>

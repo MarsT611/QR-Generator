@@ -1,0 +1,57 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="postulacionv1" directorySegmentName="seg_0" id="0227C8BC-7268-AE54-F0BD-1A769E7D7179">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="puntaje_tecnico" id="3995F9D9-4613-616C-534D-EE28C74CE4D9">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="monto_adjudicado_uf" id="4D47636F-6B8C-9636-3A3D-9C50075305CC">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="fecha_postulacion" id="8A275B55-BA3F-4415-CF49-87AFD1A6DFFD">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="nombre_ejecutivo" id="B763677A-B098-1640-A533-BAB40A18BB15">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="admisible" id="D0ADCF91-82E0-08DE-527F-9C2C66A8DA99">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="folio" id="F25FE27E-C456-8361-F352-1E25EA565EEB">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_carro" id="FE6658FA-0E77-61E8-7044-2DF9108F4369">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="postulacion_pk" id="56C10489-6810-9711-2718-A14968ABD275">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<nameChanged>true</nameChanged>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

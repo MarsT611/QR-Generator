@@ -1,0 +1,135 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="08C83EE3-D205-DE5A-9772-6705B376EC28" name="postulacion">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>2146FB90-41F9-F0DF-3CA0-CAF8B743FC80</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="folio" id="51685D46-B327-597D-8EE6-C53D91391649">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>E10ED752-00E2-DCDC-FB49-111E8166AD47</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>7DE19166-986E-CC07-3A4F-ABBB8F26BF8D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_postulacion" id="23EAAF4B-C5B3-65E2-E33D-D756A4E41B70">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>0C2CCA2F-749E-264D-A36C-2F5D3C778983</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>09E1402C-733D-AAFA-73C8-3B47CCF06052</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="puntaje_tecnico" id="256B8990-F795-109F-DD9E-E723DFF7C371">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>D4BCB0A7-9D66-1C67-36D1-20E7E7CB5AD9</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>D1382233-FC85-A16F-B3DE-8C760B6ACE1E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="monto_adjudicado_uf" id="F7869AED-77C7-609A-5EB5-5ACB17106EF2">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>CFFEFAE2-374D-EBC5-1B09-BF408762A0F7</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>06113B65-B77F-0D1F-A996-05E774B4D671</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="admisible" id="6A674530-2C48-072A-65AE-8E8CEB7A5E74">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>189B2E0F-669B-148C-816C-E0362C9D3F57</importedID>
+<constraintName>postulacion_admisible_ck</constraintName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>8286DC6C-9DBD-19C4-EA80-021FE610186F</domain>
+<listOfValues>
+<valueDef value="N" description=""/>
+<valueDef value="S" description=""/>
+</listOfValues>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_ejecutivo" id="E565D01A-064A-2A24-B48C-81540BB3FEC1">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>F88C1E99-B70B-73F4-9FDB-E3454CFC53EA</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>41D083BC-603E-CE7E-57E3-54FEBF5133E7</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_carro" id="B890CEE5-C0D6-7F3B-4B95-DF5ED1081B85">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>C1C58671-01CF-BD82-3385-EBA59DDBB259</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>FDDAD2DD-5611-ACAF-A1F2-80F3CE56691D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="C1DBAC1B-BC66-E8B8-19A1-47F317CF4EE7" referredColumn="5EE550E9-8136-61DC-CD43-DFEDBF91A6FC"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="FF3C2920-2F88-E977-1874-AE9C8E9D1A12" name="postulacion_pk">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>2A12221F-4E04-2656-8A77-E60198B00D97</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="51685D46-B327-597D-8EE6-C53D91391649"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="2654F7EA-7A92-1842-BC11-2A7B2263E1BF" name="postulacion_carro_fkv2">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="B890CEE5-C0D6-7F3B-4B95-DF5ED1081B85"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,62 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9BE28CB8-73C6-AFEB-C0F6-CDE26A282644" name="eventual">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>4F5B4A30-0D1F-21B6-E375-9EEC5E45C930</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="rut manip" id="1EA440C5-2D60-F39A-C616-CFC5A2C128F9">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>3D4B00DF-A6A3-5474-4159-D95ABB7DFD90</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<referedAttribute>68C57418-A40B-5A06-A55D-94F352367D4B</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>79B40FF8-C33D-8575-A670-6F7E401B424D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="valor jornada" id="3D4C5972-EDA4-1E2B-F561-203CBCDF2B86">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>9F7784D8-363D-5A09-0A37-4E260758996D</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>3D3E67AE-DEDF-7429-15BA-FA06556F1961</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="CFB0A22D-8AF2-BB3E-85A0-B1CF54104AB6" name="eventual pk">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>F66D3C58-C7E6-8634-C091-782BECD03EDB</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>1EA440C5-2D60-F39A-C616-CFC5A2C128F9</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

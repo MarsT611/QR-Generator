@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="hist_rep_representante_fk" directorySegmentName="seg_0" id="3747D6B4-651A-1A1B-1148-2107486F1E80">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>F08EE16D-53B9-A26A-12DD-41EAD1B4C896</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<sourcePk>12DC5C15-A58D-5D16-E7ED-1FB0065D2F2E</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>FDB168CA-3224-130E-BA0B-0420FB5864B5</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>9A20936F-040E-D928-C2B7-F77494750854</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

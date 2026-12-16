@@ -1,0 +1,74 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A8DF7C80-D0E6-39F5-16F6-6E2D73343BA0" name="sistema salud">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>921AD32C-C557-4FF9-FBC1-6E57249502DB</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id salud" id="160B1CB3-598B-ECC8-5E61-691EE536DD41">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>69FAFFF6-BDC5-D505-E56C-BF00940EBF09</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>43DAA007-0B13-F919-B88C-62D7191B3B71</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre salud" id="B69E55A6-01BE-F17A-9411-D0D407280216">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>FB314B60-6298-AAA1-C325-6D8F795F513C</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>11940CDE-3A5A-29E4-3AFD-BE17027DE884</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tasa cotizacion" id="D19C4EDA-3824-C890-50E5-9EC036231A12">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>2869E0A8-757A-2F37-8B10-CBB649469ECA</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>D1382233-FC85-A16F-B3DE-8C760B6ACE1E</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="412CBC1A-4AA1-074D-A6C1-C95972C98FD8" name="sistema salud pk">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>0B42EF71-3ADD-0068-FCE8-740E7C417F94</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>160B1CB3-598B-ECC8-5E61-691EE536DD41</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

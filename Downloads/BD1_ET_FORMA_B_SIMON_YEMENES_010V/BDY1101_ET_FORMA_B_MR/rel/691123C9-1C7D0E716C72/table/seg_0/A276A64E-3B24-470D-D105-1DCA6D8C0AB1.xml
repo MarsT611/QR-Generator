@@ -1,0 +1,127 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A276A64E-3B24-470D-D105-1DCA6D8C0AB1" name="asignacion_espacio">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>30E859FA-8CD0-B644-477D-EDE3515CB7FC</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_carro" id="869C6EA2-8344-4E5C-7632-7A2BFD9D6CDD">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>7AC9B572-3F48-4748-3AC2-9D63DED94E24</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>FDDAD2DD-5611-ACAF-A1F2-80F3CE56691D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="90921603-0CB1-DEC4-EEF5-BE87E1B37295" referredColumn="5EE550E9-8136-61DC-CD43-DFEDBF91A6FC"/>
+</associations>
+</Column>
+<Column name="id_espacio" id="D04BA7E4-61EE-20F0-6D05-D5014F097DC5">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>CFE0CF85-12FB-5F93-7C5F-BCC4D5F8471B</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>0C9EAB65-F8BF-5D01-2225-16860979A80B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="26464669-C73B-42DF-FE87-4DC6F086C071" referredColumn="C61EA913-5F4D-83B6-6911-344FF43F965B"/>
+</associations>
+</Column>
+<Column name="dia_semana" id="DBCD927E-1270-51EC-3E41-9A8AB427D5F7">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>F86DBB51-C2A9-6063-B16A-7E22A29267A3</importedID>
+<constraintName>asig_dia_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>CA644DBA-1E31-0326-7EF3-042928ED9694</domain>
+<listOfValues>
+<valueDef value="DOMINGO" description=""/>
+<valueDef value="JUEVES" description=""/>
+<valueDef value="LUNES" description=""/>
+<valueDef value="MARTES" description=""/>
+<valueDef value="MIERCOLES" description=""/>
+<valueDef value="SABADO" description=""/>
+<valueDef value="VIERNES" description=""/>
+</listOfValues>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="hora_inicio" id="FF615606-3415-7635-A5E5-A4049DCD74CB">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>958BB74A-BD3D-F218-EEC2-7DE2595F8FC2</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>05F12C7F-ABA5-98D0-8691-7A0311DE7296</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="hora_termino" id="705271E6-6CD8-5981-7BFD-46FB0EFFD63B">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>47ACCBFF-6009-3B22-504B-82D402F6F9A7</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>05F12C7F-ABA5-98D0-8691-7A0311DE7296</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="04203E6C-7BAD-859A-F8A8-2C3EAA81BF46" name="asignacion_espacio_pk">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>F1E2A83E-593B-77F8-BD60-C200ED10157F</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="869C6EA2-8344-4E5C-7632-7A2BFD9D6CDD"/>
+<colUsage columnID="D04BA7E4-61EE-20F0-6D05-D5014F097DC5"/>
+<colUsage columnID="DBCD927E-1270-51EC-3E41-9A8AB427D5F7"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="99CED99F-083C-699B-81BA-13C397080108" name="asig_carro_fkv1">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="869C6EA2-8344-4E5C-7632-7A2BFD9D6CDD"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="816AAA67-5A0A-621C-75B3-394D468EF928" name="asig_espacio_fkv1">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D04BA7E4-61EE-20F0-6D05-D5014F097DC5"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

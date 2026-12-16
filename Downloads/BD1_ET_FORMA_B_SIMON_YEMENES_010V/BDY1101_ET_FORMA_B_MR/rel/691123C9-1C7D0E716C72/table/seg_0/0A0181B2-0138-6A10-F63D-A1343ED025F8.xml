@@ -1,0 +1,122 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="0A0181B2-0138-6A10-F63D-A1343ED025F8" name="manipulador">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>C4C2520B-DFAF-4C3B-43C7-B157B3910B8D</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut_manip" id="56592832-DD13-CE1F-1D50-8E1796610548">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>8C042350-0383-4271-5A3B-831A42A6408E</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>79B40FF8-C33D-8575-A670-6F7E401B424D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dv_manip" id="E23E2544-AEBD-0DE5-889F-2A0654591112">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>A2F1B4B5-AF77-640E-5371-2370708A4189</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>8286DC6C-9DBD-19C4-EA80-021FE610186F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pnombre" id="6E31578D-43AD-8A42-30A0-2F97ADC771DB">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>62B5DE9E-77D2-7DF7-25E1-0DCE22FBCB3E</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>11940CDE-3A5A-29E4-3AFD-BE17027DE884</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ap_paterno" id="658A5613-C314-94E5-2293-9A71FDC72A57">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>C49A666B-22CF-C678-24BE-E6F9D938C5F6</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>11940CDE-3A5A-29E4-3AFD-BE17027DE884</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ap_materno" id="F136FFC6-11B4-D8C7-8831-D82F3957C3E9">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>B44953F2-3818-D97D-7ED3-8B61BE34EACA</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>11940CDE-3A5A-29E4-3AFD-BE17027DE884</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nro_certificado" id="753B8DFE-8483-CC7D-352A-9408CDD605E3">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>4865C056-7214-6B3D-DD5B-CAABF280C36E</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>A44DE404-2CAD-C3FE-4B73-B67F20866140</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="4F940DC5-24ED-9269-C2A5-D620D36ACB5B" name="manipulador_pk">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>1277E0AC-C501-C2C8-DF51-120303FB156F</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="56592832-DD13-CE1F-1D50-8E1796610548"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="E2B29FD6-1B81-3B7E-CBAC-0CAB11CE788A" name="manipulador_cert_uk">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>80D1825D-B4BD-2EC6-6FC0-2D6452467129</importedID>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="753B8DFE-8483-CC7D-352A-9408CDD605E3"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+<tableCheckConstraints itemClass="oracle.dbtools.crest.model.design.constraint.TableLevelConstraint">
+<tableCheckConstraint name="manipulador_tipo_ck" directorySegmentName="seg_0" id="A32C61B5-CD30-FD8B-2E7A-D4831499126C">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>088F23DA-2AA4-6BBD-B4C7-431AB80BDB23</importedID>
+<rule><![CDATA[tipo_manipulador IN ('D','E')]]></rule>
+</tableCheckConstraint>
+</tableCheckConstraints>
+</Table>

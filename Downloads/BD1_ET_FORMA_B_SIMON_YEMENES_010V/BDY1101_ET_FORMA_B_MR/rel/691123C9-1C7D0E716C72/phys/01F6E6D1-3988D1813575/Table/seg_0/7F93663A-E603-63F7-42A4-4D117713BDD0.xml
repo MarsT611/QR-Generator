@@ -1,0 +1,32 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<TableProxyOraclev20c class="oracle.dbtools.crest.model.design.storage.oracle.v20c.TableProxyOraclev20c" name="comunav1" directorySegmentName="seg_0" id="7F93663A-E603-63F7-42A4-4D117713BDD0">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<logging>YES</logging>
+<partitionedRowMovement>DISABLE</partitionedRowMovement>
+<temporaryChanged>false</temporaryChanged>
+<accessDriverType>oracle_loader</accessDriverType>
+<rejectLimit></rejectLimit>
+<columnProxies itemClass="oracle.dbtools.crest.model.design.storage.oracle.v12c.ColumnProxyOraclev12c">
+<ColumnProxy name="nombre_comuna" id="15E97255-07F7-E0D4-57E6-0E41D1660DAD">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+</ColumnProxy>
+<ColumnProxy name="id_comuna" id="A1BD1353-1A8E-8B9F-3E2F-E0363BFB32F0">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+</ColumnProxy>
+</columnProxies>
+<primaryKeys>
+<PrimaryKey class="oracle.dbtools.crest.model.design.storage.oracle.v10g.PKProxyOraclev10g" name="comuna_pk" id="195077F0-3B13-AAEB-8225-218987D733FE">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<nameChanged>true</nameChanged>
+<indexSort>SORTED</indexSort>
+</PrimaryKey>
+</primaryKeys>
+</TableProxyOraclev20c>

@@ -1,0 +1,100 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="A8C10FC1-EBD0-4D06-7674-5CAC79A13D11" name="dependientev1">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>6E88E338-146D-F04E-FCFC-03CE4B76EAED</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut_manip" id="E3C49E52-5ED0-5776-BBB5-CBD3D43267B9">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>A1670107-C367-409D-4A1B-718538E93140</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>79B40FF8-C33D-8575-A670-6F7E401B424D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="sueldo_base" id="6811BBC1-6D1C-0A59-5C2E-E7113F1CFACA">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>7A0B434C-6197-1E7B-8D84-91DCEB2CEF70</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>79B40FF8-C33D-8575-A670-6F7E401B424D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="fecha_contrato" id="B94338BC-B0A3-393F-8ED7-D9BF1207AE05">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>EA1FF37C-20C0-009B-4883-70F66A962130</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>09E1402C-733D-AAFA-73C8-3B47CCF06052</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_afp" id="0D096240-9B78-2819-04CE-40DF2FC9EC14">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>8622777A-365F-DF95-B7FA-EBBCCA7FEC17</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>43DAA007-0B13-F919-B88C-62D7191B3B71</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_salud" id="F81EA915-569E-C1DB-1CF0-2B48B8E7A225">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>FDB591B4-EBB9-2337-A85A-26D346858FCC</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>43DAA007-0B13-F919-B88C-62D7191B3B71</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="id_carro" id="E46B28BF-E6F5-FD46-2CDC-041632CF43F9">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>89FD3E49-BDBC-4A5A-43D3-C1347C044A19</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>FDDAD2DD-5611-ACAF-A1F2-80F3CE56691D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="F1A9FAB6-019B-561E-2706-E331BBD844DC" name="dependiente_pkv1">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>B6097016-3383-6859-BA11-A23E9F0FB265</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="E3C49E52-5ED0-5776-BBB5-CBD3D43267B9"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

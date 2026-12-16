@@ -1,0 +1,92 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="9A20936F-040E-D928-C2B7-F77494750854" name="historial representante">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>EC79050B-B84B-4AA0-5704-C6F1D97CA87D</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id carro" id="23FD95D7-7689-2A8F-BE40-E1A13BD6A6C0">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>36D2A517-6F7C-F9F4-27A9-2910E9BBB953</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<referedAttribute>76EC42C3-471B-33BA-5D1A-4E3EE07E0925</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>FDDAD2DD-5611-ACAF-A1F2-80F3CE56691D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="rut rep" id="DCA9C97E-B657-BE68-396D-E061C2DEC970">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>3747D6B4-651A-1A1B-1148-2107486F1E80</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<referedAttribute>145F0BED-77DA-1036-832C-A433D546A842</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>79B40FF8-C33D-8575-A670-6F7E401B424D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha inicio" id="3A8F5267-0420-DC45-9077-2203E5CCA656">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>8639B367-25C9-A597-5B69-19F11FC2157A</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>09E1402C-733D-AAFA-73C8-3B47CCF06052</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="fecha termino" id="96DF4E73-8C9E-D778-9CE9-BEE51484A9F8">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>C3FF96DC-FEE5-D65F-906A-18E7DD34A056</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT007</logicalDatatype>
+<domain>09E1402C-733D-AAFA-73C8-3B47CCF06052</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="0D9CAF5F-1B1B-D1E0-A2ED-858AD9A0626E" name="historial representante pk">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>1FED31DB-E45A-018A-6468-B9FB815A95EC</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>23FD95D7-7689-2A8F-BE40-E1A13BD6A6C0</attributeRef>
+<attributeRef>DCA9C97E-B657-BE68-396D-E061C2DEC970</attributeRef>
+<attributeRef>3A8F5267-0420-DC45-9077-2203E5CCA656</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

@@ -1,0 +1,113 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="F01A16AE-31A6-DEA8-2B0A-7C586660C43F" name="representante_legalv1">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>253F8BBF-D96B-E6BD-2EDD-241382F02085</importedID>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="rut_rep" id="CF5CA655-D36F-6119-E91F-17F66A2FE419">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>8F189E4A-1C2E-5EFA-B914-EA8D64F99AD5</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>79B40FF8-C33D-8575-A670-6F7E401B424D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="dv_rep" id="2C045947-FC3D-DAC9-2043-D4719DC8D2A3">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>B827102E-2CDD-8BD2-A846-917F11DDF135</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<domain>8286DC6C-9DBD-19C4-EA80-021FE610186F</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="pnombre" id="505B74DC-96AC-89C3-D26A-C641FCEFEB5E">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>DA80171F-C881-9C0E-0B20-FBECE8D49372</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>11940CDE-3A5A-29E4-3AFD-BE17027DE884</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="snombre" id="AA921AE6-D8F9-9801-1241-A520106FE302">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>9AF6C863-EAA6-F39D-2D05-E3D5A6EEE2B0</importedID>
+<nullsAllowed>true</nullsAllowed>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>11940CDE-3A5A-29E4-3AFD-BE17027DE884</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ap_paterno" id="5B817AE4-3F05-1E33-F022-2A9B8062E0F4">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>46E377D8-6E2D-E576-9DCA-FAE407DAF4F1</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>11940CDE-3A5A-29E4-3AFD-BE17027DE884</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="ap_materno" id="960F9073-05AF-2E55-AFEE-CA822206770D">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>41A83FB5-DCCF-8409-D697-EC73E45F1398</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>11940CDE-3A5A-29E4-3AFD-BE17027DE884</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="correo" id="ED46E6DD-0F14-E5B5-AE63-FA24E72288F7">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>22F025FE-0135-5905-59A0-7DEAD096AE27</importedID>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>41D083BC-603E-CE7E-57E3-54FEBF5133E7</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="CEEB268D-C4B4-0F73-1DA3-CA62B53C3678" name="representante_legal_pkv1">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MR_NORMALIZADO.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:18:16 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>1DCF0D23-48B1-CBA1-EF90-9E1CE9FB8CA3</importedID>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="CF5CA655-D36F-6119-E91F-17F66A2FE419"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="26464669-C73B-42DF-FE87-4DC6F086C071" containerWithKeyObject="A276A64E-3B24-470D-D105-1DCA6D8C0AB1" localFKIndex="816AAA67-5A0A-621C-75B3-394D468EF928" name="asig_espacio_fkv1">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>F1520C44-CC06-4358-E60B-D4823B4421DD</importedID>
+<referredTableLongName>espacio_publico</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>F51E9E06-F636-E3CA-D295-FFDC95657337</referredTableID>
+<keyObject>83AFA523-9D38-0DF2-4F72-2DD0EAE375CF</keyObject>
+<referredKeyID>83AFA523-9D38-0DF2-4F72-2DD0EAE375CF</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_espacio</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

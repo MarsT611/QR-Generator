@@ -1,0 +1,115 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="DDEDD5DC-769E-B1BA-AD1D-D4494052F9C4" name="asignacion espacio">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>A276A64E-3B24-470D-D105-1DCA6D8C0AB1</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id carro" id="DA7C60C5-7CA4-4967-32FE-382F2269EBF1">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>C07125A6-A73E-50B1-9A3D-84F7C7EBF73E</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<referedAttribute>76EC42C3-471B-33BA-5D1A-4E3EE07E0925</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>FDDAD2DD-5611-ACAF-A1F2-80F3CE56691D</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id espacio" id="6930CA09-5776-9EC4-92F2-D40F5F516AD2">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>C962C4EC-3BEC-DE00-44F2-1C9B0A129D35</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<referedAttribute>D07B00AE-04BD-631C-B201-8CAC3A1A2AFA</referedAttribute>
+<use>0</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<domain>0C9EAB65-F8BF-5D01-2225-16860979A80B</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="dia semana" id="B48D2E2C-A033-E992-A717-28C2B843ACB2">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>DBCD927E-1270-51EC-3E41-9A8AB427D5F7</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<constraintName>asig_dia_ck</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>CA644DBA-1E31-0326-7EF3-042928ED9694</domain>
+<listOfValues>
+<valueDef value="DOMINGO" description=""/>
+<valueDef value="JUEVES" description=""/>
+<valueDef value="LUNES" description=""/>
+<valueDef value="MARTES" description=""/>
+<valueDef value="MIERCOLES" description=""/>
+<valueDef value="SABADO" description=""/>
+<valueDef value="VIERNES" description=""/>
+</listOfValues>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="hora inicio" id="41D9D8B9-A62A-9EDD-9B00-4A1F953F65FA">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>FF615606-3415-7635-A5E5-A4049DCD74CB</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>05F12C7F-ABA5-98D0-8691-7A0311DE7296</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="hora termino" id="00C51BBB-47F0-4449-AE02-01307C2F09AE">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>705271E6-6CD8-5981-7BFD-46FB0EFFD63B</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<use>0</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<domain>05F12C7F-ABA5-98D0-8691-7A0311DE7296</domain>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="AAECB96E-37E4-56F0-F582-19E73A6D8B43" name="asignacion espacio pk">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>04203E6C-7BAD-859A-F8A8-2C3EAA81BF46</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>DA7C60C5-7CA4-4967-32FE-382F2269EBF1</attributeRef>
+<attributeRef>6930CA09-5776-9EC4-92F2-D40F5F516AD2</attributeRef>
+<attributeRef>B48D2E2C-A033-E992-A717-28C2B843ACB2</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

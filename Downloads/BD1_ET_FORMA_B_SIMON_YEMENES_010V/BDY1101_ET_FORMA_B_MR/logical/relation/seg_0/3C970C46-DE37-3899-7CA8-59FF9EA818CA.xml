@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="jornada_manipulador_fk" directorySegmentName="seg_0" id="3C970C46-DE37-3899-7CA8-59FF9EA818CA">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>B0CEFE8F-9491-CB54-E753-84DF867D528A</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<sourcePk>C682F49D-E801-7DF3-83C8-96652DFF6B2F</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>0C356344-A812-A2FD-53CF-EA497450B628</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>5ECBCD13-EE2F-F86F-66E3-ABB408B0BBE4</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

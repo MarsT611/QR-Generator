@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="carro_rubro_fk" directorySegmentName="seg_0" id="4423F22A-E386-DABB-5A12-070515EB43FB">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>1FFEEC71-97E0-4525-F43C-845D32705E9C</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<sourcePk>D4D326BD-6D7A-3BA1-B756-7B782ACD7E8D</sourcePk>
+<identifying>false</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>D3E1C71D-33E0-BEFB-E803-DE607D1FC7A1</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>F9DB9776-9E81-1500-3B8E-9C64AB407D19</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

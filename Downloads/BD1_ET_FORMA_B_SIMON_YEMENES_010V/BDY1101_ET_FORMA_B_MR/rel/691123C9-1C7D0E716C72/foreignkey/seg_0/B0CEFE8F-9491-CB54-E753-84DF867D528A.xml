@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="B0CEFE8F-9491-CB54-E753-84DF867D528A" containerWithKeyObject="992D1F86-22CB-918C-145A-1969FCE61AE9" localFKIndex="BF61E240-CCCC-4E5B-62B1-02F53F5B1453" name="jornada_manipulador_fkv1">
+<sourceDDLFile>BDY1101_ET_FORMA_B_MER.ddl</sourceDDLFile>
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:14:54 UTC</createdTime>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<importedID>BEE4CF6B-1417-197A-99AE-80915B511949</importedID>
+<referredTableLongName>manipulador</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>0A0181B2-0138-6A10-F63D-A1343ED025F8</referredTableID>
+<keyObject>4F940DC5-24ED-9269-C2A5-D620D36ACB5B</keyObject>
+<referredKeyID>4F940DC5-24ED-9269-C2A5-D620D36ACB5B</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>rut_manip</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

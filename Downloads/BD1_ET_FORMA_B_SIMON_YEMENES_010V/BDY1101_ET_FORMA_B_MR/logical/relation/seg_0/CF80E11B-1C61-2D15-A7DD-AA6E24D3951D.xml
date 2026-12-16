@@ -1,0 +1,20 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="jornada_carro_fk" directorySegmentName="seg_0" id="CF80E11B-1C61-2D15-A7DD-AA6E24D3951D">
+<createdBy>usera</createdBy>
+<createdTime>2026-12-14 23:15:12 UTC</createdTime>
+<generatorID>8F8196F9-44A3-E67A-63F2-1BC0AD290AD4</generatorID>
+<ownerDesignName>BDY1101_ET_FORMA_B_MR</ownerDesignName>
+<engineerTo>
+<item key="691123C9-2C51-56AF-EABC-1C7D0E716C72" value="true"/>
+</engineerTo>
+<sourcePk>7FC978F7-8BBA-711E-EB89-9C580E1867A7</sourcePk>
+<identifying>true</identifying>
+<optionalSource>true</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F9DB9776-9E81-1500-3B8E-9C64AB407D19</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>5ECBCD13-EE2F-F86F-66E3-ABB408B0BBE4</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>
